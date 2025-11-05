@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">리뷰 크롤러</string>
+    <string name="product_name">제품명</string>
+    <string name="start_date">시작 날짜</string>
+    <string name="end_date">종료 날짜 (선택)</string>
+    <string name="search">검색</string>
+    <string name="show_graph">그래프 보기</string>
+    <string name="review_list">리뷰 목록</string>
+    <string name="positive">긍정</string>
+    <string name="negative">부정</string>
+    <string name="neutral">중립</string>
+    <string name="source">출처</string>
+    <string name="author">작성자</string>
+    <string name="date">날짜</string>
+    <string name="no_reviews">리뷰가 없습니다</string>
+    <string name="loading">로딩 중...</string>
+    <string name="error">오류가 발생했습니다</string>
+</resources>
+

@@ -1,0 +1,6 @@
+com.example.reviewcrawler.test.app-androidTest-0 C:\NewWork\app\build\generated\res\resValues\androidTest\debug
+com.example.reviewcrawler.test.app-mergeDebugAndroidTestResources-1 C:\NewWork\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+com.example.reviewcrawler.test.app-mergeDebugAndroidTestResources-2 C:\NewWork\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+com.example.reviewcrawler.test.app-merged_res-3 C:\NewWork\app\build\intermediates\merged_res\debugAndroidTest
+com.example.reviewcrawler.test.app-jetified-core-1.5.0-4 C:\Users\youhu\.gradle\caches\transforms-3\b9a6fc8768ed3eb62c22ebc1f9927e8f\transformed\jetified-core-1.5.0\res
+com.example.reviewcrawler.test.app-jetified-annotation-experimental-1.3.0-5 C:\Users\youhu\.gradle\caches\transforms-3\e009427beb43bd19c9b80d5bc69c3719\transformed\jetified-annotation-experimental-1.3.0\res

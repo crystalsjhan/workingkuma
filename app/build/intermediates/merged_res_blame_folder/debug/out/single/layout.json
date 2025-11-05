@@ -1,0 +1,18 @@
+[
+    {
+        "merged": "com.example.reviewcrawler.app-mergeDebugResources-3:/layout/item_review.xml",
+        "source": "com.example.reviewcrawler.app-main-6:/layout/item_review.xml"
+    },
+    {
+        "merged": "com.example.reviewcrawler.app-mergeDebugResources-3:/layout/activity_main.xml",
+        "source": "com.example.reviewcrawler.app-main-6:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.reviewcrawler.app-mergeDebugResources-3:/layout/activity_review_list.xml",
+        "source": "com.example.reviewcrawler.app-main-6:/layout/activity_review_list.xml"
+    },
+    {
+        "merged": "com.example.reviewcrawler.app-mergeDebugResources-3:/layout/activity_graph.xml",
+        "source": "com.example.reviewcrawler.app-main-6:/layout/activity_graph.xml"
+    }
+]
